@@ -1,0 +1,15 @@
+# Dependencies (npm cài thư viện vào đâu?)
+???/
+
+# Build output (Vite build ra thư mục nào?)
+???/
+
+# Log
+npm-debug.log*
+
+# Secrets: bỏ qua .env và .env.local, nhưng VẪN commit .env.example
+.env
+.env.*
+!.env.example
+
+# IDE, OS: giống bên BE
